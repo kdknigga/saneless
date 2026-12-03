@@ -10,7 +10,7 @@
 # Pinned to the uv series pyproject.toml builds with,
 # `requires = ["uv_build>=0.12.18,<0.13.0"]`; a bump across that ceiling needs
 # the constraint widened in the same pull request.
-FROM ghcr.io/astral-sh/uv:0.12.23@sha256:61d393e44e249f2e4b526b6c7ddcecce245946826e608e11c93ad4f5bba55b21 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.12@sha256:9a080616fc96583cc7014041433121eec66b0e00d255a25b4d9ba81397716fbb AS uv
 
 # Stage 1: Build.
 #
