@@ -39,7 +39,7 @@ jobs:
       # `--no-sync` is required: a bare `uv run` would install the project,
       # compile python-sane and fail on the missing `sane/sane.h`.
       - run: uv run --no-sync mkdocs build --strict
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         if: github.event_name == 'push'
         with:
           path: site
